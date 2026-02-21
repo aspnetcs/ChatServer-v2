@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: chatserver
+  servlet:
+    multipart:
+      max-file-size: 2000MB
+      max-request-size: 2000MB
+
+# 缓存配置
+pdf:
+  cache:
+    enabled: true
+    
+video:
+  time: 5000
+
+# 微信小程序配置
+# wechat:
+  # appid: ${WECHAT_APPID:wxc447412683ef0d10}
+  # secret: ${WECHAT_SECRET:32309d488a6c5b0048ccac5a27750e38}
+wechat:
+  appid: ${WECHAT_APPID:wxf69240fffcf05b5d}
+  secret: ${WECHAT_SECRET:a0328061c994a9887aa6dd7fa3f57594}
